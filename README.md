@@ -2,7 +2,7 @@
 
 Personal developer portfolio built with **Next.js 14 (App Router)**, **React 18**, and **Tailwind CSS**, presenting verified software engineering experience, technical skills, education, certifications, an embedded CV viewer, and a categorized showcase of 17 full-stack, frontend, backend API, and landing page projects.
 
-🌐 **Live Demo:** [https://nextjs-portfolio-psi-lime.vercel.app/](https://nextjs-portfolio-psi-lime.vercel.app/)
+🌐 **Live Demo:** [https://nextjs-portfolio-jjf8.vercel.app/](https://nextjs-portfolio-jjf8.vercel.app/)
 
 ---
 
