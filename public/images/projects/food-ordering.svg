@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D14"/>
+      <stop offset="100%" stop-color="#121623"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+
+  <!-- Outer Browser / Terminal Frame -->
+  <rect x="24" y="22" width="752" height="406" rx="14" fill="#0E111A" fill-opacity="0.9" stroke="#22293A" stroke-width="1.5"/>
+
+  <!-- Top Window Bar -->
+  <path d="M 24 36 Q 24 22 38 22 L 762 22 Q 776 22 776 36 L 776 62 L 24 62 Z" fill="#141824"/>
+  <line x1="24" y1="62" x2="776" y2="62" stroke="#22293A" stroke-width="1"/>
+  <circle cx="48" cy="42" r="5.5" fill="#374151"/>
+  <circle cx="66" cy="42" r="5.5" fill="#374151"/>
+  <circle cx="84" cy="42" r="5.5" fill="#374151"/>
+
+  <!-- Category Pill in Window Bar -->
+  <rect x="112" y="30" width="230" height="24" rx="6" fill="#0B0D14" stroke="#22293A" stroke-width="1"/>
+  <text x="227" y="46" fill="#9CA3AF" font-family="monospace" font-size="11" font-weight="600" text-anchor="middle" letter-spacing="1">MOBILE FULL-STACK</text>
+
+  <!-- Right Type Badge -->
+  <rect x="704" y="30" width="52" height="24" rx="6" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="730" y="46" fill="#F59E0B" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">APP</text>
+
+  <!-- Accent Top Line -->
+  <rect x="44" y="92" width="56" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Project Title & Stack Subtitle -->
+  <text x="44" y="138" fill="#F9FAFB" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5">Food Ordering Application</text>
+  <text x="44" y="170" fill="#9CA3AF" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="400">React Native (Expo) • Redux Toolkit • NestJS • Prisma</text>
+
+  <!-- Divider -->
+  <line x1="44" y1="202" x2="756" y2="202" stroke="#1E2433" stroke-width="1"/>
+
+  <!-- Section Label -->
+  <text x="44" y="236" fill="#6B7280" font-family="monospace" font-size="11" font-weight="600" letter-spacing="1.5">VERIFIED ARCHITECTURE &amp; CORE MODULES</text>
+
+  <!-- 2x2 Feature Modules Grid -->
+  
+        <g transform="translate(44, 260)">
+          <rect width="345" height="52" rx="8" fill="#131722" stroke="#22293A" stroke-width="1"/>
+          <circle cx="22" cy="26" r="5" fill="#F59E0B"/>
+          <text x="38" y="31" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">React Native + NativeWind UI</text>
+        </g>
+        <g transform="translate(409, 260)">
+          <rect width="345" height="52" rx="8" fill="#131722" stroke="#22293A" stroke-width="1"/>
+          <circle cx="22" cy="26" r="5" fill="#F59E0B"/>
+          <text x="38" y="31" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">Redux Toolkit + React Query</text>
+        </g>
+        <g transform="translate(44, 328)">
+          <rect width="345" height="52" rx="8" fill="#131722" stroke="#22293A" stroke-width="1"/>
+          <circle cx="22" cy="26" r="5" fill="#F59E0B"/>
+          <text x="38" y="31" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">NestJS 11 + PostgreSQL API</text>
+        </g>
+        <g transform="translate(409, 328)">
+          <rect width="345" height="52" rx="8" fill="#131722" stroke="#22293A" stroke-width="1"/>
+          <circle cx="22" cy="26" r="5" fill="#F59E0B"/>
+          <text x="38" y="31" fill="#E5E7EB" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500">JWT Auth & Stripe Checkout</text>
+        </g>
+</svg>
