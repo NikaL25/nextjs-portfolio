@@ -21,19 +21,39 @@ const EmailSection = () => {
 
     setStatus("sending");
 
+    const formData = new FormData(formRef.current);
+    const name = String(formData.get("name") || "").trim();
+    const email = String(formData.get("email") || "").trim();
+    const message = String(formData.get("message") || "").trim();
+
+    const serviceId =
+      process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "service_vqw40gf";
+    const templateId =
+      process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "template_ug2b3s8";
+    const publicKey =
+      process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "8QSEc118eZ90s96_H";
+
     emailjs
-      .sendForm(
-        "service_lkyexgd",
-        "template_ug2b3s8",
-        formRef.current,
-        "THuhGqdV7u_bLO13X"
+      .send(
+        serviceId,
+        templateId,
+        {
+          name,
+          from_name: name,
+          email,
+          from_email: email,
+          reply_to: email,
+          message,
+        },
+        publicKey
       )
       .then(
         () => {
           setStatus("success");
-          formRef.current.reset();
+          formRef.current?.reset();
         },
-        () => {
+        (error) => {
+          console.error("EmailJS error:", error);
           setStatus("error");
         }
       );
